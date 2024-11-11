@@ -13,6 +13,10 @@ Die Kriterien sind:
 * Jahr
 * Hashtags (z.B. `#Trump`)
 * Format und Qualität (z.B. `mp4_1080p`)
+  * mp4 = Video
+  * mp3 = Audio
+  * doc = Dokumente z.B. Quellenangaben, oft auch mit einem Transskript
+  * orig = Video in der Original-Qualität (bei neueren Inhalten meistens sehr groß)
 
 Bei Sprache kann pro Regel immer nur eine ausgewählt werden.
 
