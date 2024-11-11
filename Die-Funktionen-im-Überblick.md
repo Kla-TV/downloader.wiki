@@ -57,8 +57,9 @@ Fehlende Inhalte werden hinzugefügt und überflüssige Inhalte werden automatis
 Die Synchronisierung wird immer automatisch durchgeführt, wenn eine Download-Regel geändert wurde oder wenn neue Daten vom Server kommen.
 
 
+## Menü
 
-## Menü: Daten → Daten aktualisieren
+### Daten → Daten aktualisieren
 
 Dies lädt die neusten Metadaten vom ausgewählten Kla.TV-Server herunter.
 Mit Metadaten ist die Liste der vorhandenen Videos und Dateien, die zum Download verfügbar sind.
@@ -71,7 +72,7 @@ Das Programm sucht standardmäßig alle 24 Stunden automatisch nach neuen Metada
 
 
 
-## Menü: Daten → Torrents synchronisieren
+### Daten → Torrents synchronisieren
 
 Diese Funktion synchronisiert die ausgewählten Downloads erneut mit dem [Torrent-Client](https://github.com/Kla-TV/downloader/wiki#grundlegende-funktionsweise).
 Das bedeutet, der Kla.TV Downloader sagt dem Torrent-Client, welche Inhalte er herunterladen und anbieten soll und welche nicht.
@@ -84,3 +85,40 @@ Wird wieder eine Download-Regel hinzugefügt, welche diese Inhalte erneut einsch
 
 Normalerweise muss dies nicht manuell ausgeführt werden. Die Benutzung macht Sinn, wenn man im Torrent-Client manuelle Änderungen an Kla.TV Downloads vorgenommen hat: z.B. einige/alle Downloads pausiert oder gelöscht.
 
+
+
+### Server
+
+Kla.TV stellt mehrere sogenannte Mirror-Server zur Verfügung. Dies sind Server, welche die Inhalte zum Download anbieten.
+
+Damit das Programm seine Arbeit tun kann, muss es sich mit einem dieser Server verbinden und von dort Daten abfragen.
+
+Normalerweise ist es egal, welchen der Server man verwendet. Sie sollten alle die selben Daten haben und anbieten. Es sind bloß so viele, damit sie nicht überlastet werden, wenn viele Leute darauf zugreifen. So kann sich die Last verteilen.
+
+**Verwendung:**
+
+Manchmal kann es aber vorkommen, dass ein Server ausfällt. Das kann verschiedenste Gründe haben. z.B. Überlastung, Hacker-Angriff, technischer Fehler, Wartungsarbeiten, etc.
+
+Wenn dies passiert, bekommt der Kla.TV Downloader seine benötigten Daten nicht und kann damit seine Arbeit nicht erledigen.
+
+In diesem Fall kann man den Server wechseln um einen anderen zu probieren. Sofern nicht alle gleichzeitig ausfallen hat man so die Möglichkeit, dass die Anwendung weiter funktioniert.
+
+
+
+## Knöpfe
+
+### Dateien anzeigen
+
+Rechts unten in der Hauptanwendung ist ein Knopf `Dateien anzeigen`. Dieser öffnet den Ordner in dem die ausgewählten Dateien herunter geladen werden. Ganz einfach.
+
+
+### Torrent-Client öffnen
+
+Rechts unten in der Hauptanwendung ist ein Knopf `Torrent-Client öffnen`. Dieser öffnet den mitgelieferten Torrent-Client.
+
+Im Torrent-Client kann der aktuelle Download- und Seeding-Fortschritt gesehen werden.
+
+
+### Das Kla.TV Logo
+
+Ein Klick auf das `Kla.TV` Logo oben rechts öffnet die [kla.tv](https://kla.tv) Webseite.
