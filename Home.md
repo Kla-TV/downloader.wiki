@@ -15,3 +15,16 @@ Außerdem werden die von dir heruntergeladenen Inhalte automatisch im Torrent-Ne
 Durch deine Teilnahme und Nutzung der App hilfst du somit mit, das Vermächtnis von Kla.TV zu sichern und für die Zukunft zu erhalten.
 
 Wenn viele Menschen mitmachen haben Zensur und/oder technischen Probleme keine Chance mehr!
+
+## Grundlegende Funktionsweise
+
+Der Kla.TV Downloader besteht aus 2 Teilen:
+* **Kla.TV Downloader**: Die Hauptanwendung lädt die Liste der verfügbaren Inhalte herunter und bietet die Möglichkeit auszuwählen, was du herunterladen möchtest.
+* **qBittorrent**: Ist die Auswahl getroffen werden die einzelnen Downloads an den mitgelieferten Torrent-Client übergeben, welcher dann die eigentliche Arbeit macht.
+
+Der Torrent-Client lädt die ausgewählten Inhalte entweder direkt von Kla.TV-Servern oder aber von anderen Nutzern, die bereits Daten haben, herunter.
+Dabei werden bereits heruntergeladene Inhalte auch direkt wieder anderen interessierten Nutzern der Anwendung zur Verfügung gestellt und ggf. hochgeladen.
+
+qBittorrent ist ein effizienter und ausgereifter Torrent-Client mit vielen fortschrittlichen Funktionen.
+
+
