@@ -22,6 +22,38 @@ Bei Jahr und den Hashtags kann auch `<alle>` gewählt werden.
 
 Bei Qualität/Format gibt es keine `<alle>` Option, da es wenig Sinn macht mehrere Formate vom selben Typ zu laden z.B. `mp4_1080p` und `mp4_720p` herunterzuladen. Dennoch ist es durch manuelle Auswahl mehrere Formate möglich beliebige oder auch alle Formate herunterzuladen.
 
+
+
+### Download-Regeln erstellen
+
+Im Hauptprogramm (dem Kla.TV Downloader) sind im oberen Bereich 4 Listen zu finden. Hier kannst du auswählen welche Inhalte und Formate dich interessieren.
+
+Auf der rechten Seite wird angezeigt, wie viele Dateien ausgewählt sind und wie groß diese sind.
+
+Darunter ist ein Knopf `Regel hinzufügen`, welche die getroffene Auswahl in Form einer Download-Regel speichert und daraufhin im unteren Bereich in der Liste anzeigt.
+
+
+
+### Download-Regeln löschen
+
+Im unteren Bereich des Hauptprogramms (dem Kla.TV Downloader) wird im unteren Bereich die Liste der Download-Regeln angezeigt.
+
+Klicke eine Regel an und du kannst rechts daneben mit einem Klick auf `Regel entfernen` die gewählte Regel wieder löschen.
+
+
+
+## Synchronisierung
+
+Sieh dir zunächst [das hier](https://github.com/Kla-TV/downloader/wiki#grundlegende-funktionsweise) um die Grundlagen zu verstehen.
+
+Die Synchronisierung ist der Vorgang, bei dem der Kla.TV Downloader dem Torrent-Client sagt, welche Inhalte heruntergeladen werden sollen und welche nicht.
+
+Fehlende Inhalte werden hinzugefügt und überflüssige Inhalte werden automatisch pausiert.
+
+Die Synchronisierung wird immer automatisch durchgeführt, wenn eine Download-Regel geändert wurde oder wenn neue Daten vom Server kommen.
+
+
+
 ## Menü: Daten → Daten aktualisieren
 
 Dies lädt die neusten Metadaten vom ausgewählten Kla.TV-Server herunter.
@@ -33,6 +65,8 @@ Normalerweise muss dies nicht manuell ausgeführt werden.
 
 Das Programm sucht standardmäßig alle 24 Stunden automatisch nach neuen Metadaten.
 
+
+
 ## Menü: Daten → Torrents synchronisieren
 
 Diese Funktion synchronisiert die ausgewählten Downloads erneut mit dem [Torrent-Client](https://github.com/Kla-TV/downloader/wiki#grundlegende-funktionsweise).
@@ -41,8 +75,6 @@ Das bedeutet, der Kla.TV Downloader sagt dem Torrent-Client, welche Inhalte er h
 Falls bereits Kla.TV-Inhalte im Torrent-Client vorhanden sind, die nun aber nicht mehr ausgewählt sind (z.B. weil eine [Download-Regel](#Download-Regeln) gelöscht wurde), so werden diese Inhalte im Torrent-Client automatisch pausiert.
 
 Wird wieder eine Download-Regel hinzugefügt, welche diese Inhalte erneut einschließt, so werden sie im Torrent-Client automatisch wieder aktiviert und der Download und/oder Upload (Seeding) wird fortgesetzt.
-
-Die Synchronisierung wird automatisch durchgeführt, immer wenn eine Download-Regel geändert wurde oder wenn neue Daten vom Server kommen.
 
 **Verwendung:**
 
