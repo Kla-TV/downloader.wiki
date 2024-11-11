@@ -6,7 +6,7 @@ Die Neuste Version der App findest du hier: https://github.com/Kla-TV/downloader
 
 ## Kurz erklärt
 
-Der Kla.TV Downloader ermöglicht es dir Beiträge von Kla.TV nach diversen Suchkriterien auszuwählen und automatisiert herunter zu laden.
+Der Kla.TV Downloader ermöglicht es dir Beiträge von Kla.TV nach diversen Suchkriterien auszuwählen und automatisiert herunterzuladen.
 
 Wenn es neue Inhalte gibt, lädt er diese automatisch herunter, wenn sie auf die festgelegten Suchkriterien passen.
 
