@@ -26,5 +26,3 @@ Der Torrent-Client lädt die ausgewählten Inhalte entweder direkt von Kla.TV-Se
 Dabei werden bereits heruntergeladene Inhalte auch direkt wieder anderen interessierten Nutzern der Anwendung zur Verfügung gestellt und ggf. hochgeladen.
 
 qBittorrent ist ein effizienter und ausgereifter Torrent-Client mit vielen fortschrittlichen Funktionen.
-
-<iframe src="https://www.kla.tv/index.php?a=showembed&vidid=31075&lang=de" width="590" height="332" frameBorder="0" allowfullscreen></iframe>
