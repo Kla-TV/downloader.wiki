@@ -26,20 +26,17 @@ Mit folgenden Schritten kann der Torrent-Cient konfiguriert werden, sodass sich 
 
 1. Starte den Torrent-Client
 1. Öffne die Einstellungen (z.B. auf das `Zahnrad` klicken, oder im Menü `Werkzeug → Optionen`)
-1. Klicke auf der linken Seite auf `Webinterface`
-1. Dort stelle ein:
+1. Klicke auf der linken Seite auf `Webinterface` und stelle dort ein:
     * IP-Adresse: `*`
     * Port: `4242`
     * `Authentifizierung für Clients auf dem Localhost umgehen` aktivieren (Häckchen rein setzen)
-1. Klicke auf der linken Seite auf `BitTorrent`
-1. Dort stelle ein:
+1. Klicke auf der linken Seite auf `BitTorrent` und stelle dort ein:
     * `Warteschlange für Torrents` aktivieren
     * Die nachfolgenden Werte sind Empfehlungen. Wenn du weißt was du tust, kannst du sie auch anders einstellen.
     * `Maximal aktive Downloads:` auf `5`
     * `Maximal aktive Uploads:` auf `10000` Das ist die Anzahl der Dateien, die du seedest/anbietest.
     * `Maximal aktive Torrents:` auf `10000`
-1. Klicke auf der linken Seite auf `Verbindung`
-1. Dort stelle ein:
+1. Klicke auf der linken Seite auf `Verbindung` und stelle dort ein:
     * Die nachfolgenden Werte sind Empfehlungen. Wenn du weißt was du tust, kannst du sie auch anders einstellen.
     * `Maximale globale Anzahl der Verbindungen` auf `500`
     * `Maximal Anzahl der Verbindungen pro Torrent:` auf `20`
