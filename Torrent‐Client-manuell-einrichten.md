@@ -50,6 +50,6 @@ Nun kannst du den Kla.TV Downloader starten (falls er noch nicht lief) und losle
 
 Sobald du mindestens eine Download-Regel erstellt hast, sollten im Torrent-Client Downloads erscheinen.
 
-Falls du das schon vorher gemacht hattest, kannst du einmal im Menü `Daten` → `Torrents synchronisieren` anklicken. Dies startet den Synchronisierungsvorgang erneut.
+Falls du das schon vorher Regeln angelegt hattest, kannst du einmal im Menü `Daten` → `Torrents synchronisieren` anklicken umd die Synchronisierungsvorgang erneut zu starten.
 
 Rechts unten im Kla.TV Downloader kannst du den Fortschritt der Synchronisierung sehen.
