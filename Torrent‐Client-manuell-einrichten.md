@@ -39,9 +39,9 @@ Mit folgenden Schritten kann der Torrent-Cient konfiguriert werden, sodass sich 
 1. Klicke auf der linken Seite auf `Verbindung` und stelle dort ein:
     * Die nachfolgenden Werte sind Empfehlungen. Wenn du weißt was du tust, kannst du sie auch anders einstellen.
     * `Maximale globale Anzahl der Verbindungen` auf `500`
-    * `Maximal Anzahl der Verbindungen pro Torrent:` auf `20`
-    * `Maximal globale Anzahl von Upload-Slots:` auf `20` Das ist die Anzahl der aktiven Uploads.
-    * `Maximal Anzahl Upload-Slots pro Torrent:` auf `4`
+    * `Maximal Anzahl der Verbindungen pro Torrent` auf `20`
+    * `Maximal globale Anzahl von Upload-Slots` auf `20` Das ist die Anzahl der aktiven Uploads.
+    * `Maximal Anzahl Upload-Slots pro Torrent` auf `4`
 1. Dann unten auf `OK`
 
 Damit sollte der Torrent-Client fertig eingerichtet sein.
