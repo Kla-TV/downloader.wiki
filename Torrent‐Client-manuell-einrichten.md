@@ -22,7 +22,7 @@ Es wird empfohlen, die neuste für dein System unterstützte Version zu verwende
 
 ## Konfiguration
 
-Mit folgenden Schritten kann der Torrent-Cient konfiguriert werden, sodass sich der Kla.TV Downloader sich mit dem Torrent-Client verbinden kann:
+Mit folgenden Schritten kann der Torrent-Cient konfiguriert werden, sodass sich der Kla.TV Downloader mit dem Torrent-Client verbinden kann:
 
 1. Starte den Torrent-Client
 1. Öffne die Einstellungen (z.B. auf das `Zahnrad` klicken, oder im Menü `Werkzeug → Optionen`)
