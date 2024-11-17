@@ -25,13 +25,13 @@ Es wird empfohlen, die neuste für dein System unterstützte Version zu verwende
 Mit folgenden Schritten kann der Torrent-Cient konfiguriert werden, sodass sich der Kla.TV Downloader sich mit dem Torrent-Client verbinden kann:
 
 1. Starte den Torrent-Client
-2. Öffne die Einstellungen (z.B. auf das `Zahnrad` klicken, oder im Menü `Werkzeug → Optionen`)
-3. Klicke in der linken Seitenleiste auf `Webinterface`
-4. Dort stelle ein:
-  * IP-Adresse: `*`
-  * Port: `4242`
-  * `Authentifizierung für Clients auf dem Localhost umgehen` aktivieren (Häckchen rein setzen)
-5. Dann unten auf `OK`
+1. Öffne die Einstellungen (z.B. auf das `Zahnrad` klicken, oder im Menü `Werkzeug → Optionen`)
+1. Klicke in der linken Seitenleiste auf `Webinterface`
+1. Dort stelle ein:
+    * IP-Adresse: `*`
+    * Port: `4242`
+    * `Authentifizierung für Clients auf dem Localhost umgehen` aktivieren (Häckchen rein setzen)
+1. Dann unten auf `OK`
 
 Damit sollte der Torrent-Client fertig eingerichtet sein.
 
