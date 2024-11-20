@@ -34,8 +34,8 @@ Mit folgenden Schritten kann der Torrent-Cient konfiguriert werden, sodass sich 
     * `Warteschlange für Torrents` aktivieren
     * Die nachfolgenden Werte sind Empfehlungen. Wenn du weißt was du tust, kannst du sie auch anders einstellen.
     * `Maximal aktive Downloads:` auf `5`
-    * `Maximal aktive Uploads:` auf `10000` Das ist die Anzahl der Dateien, die du seedest/anbietest.
-    * `Maximal aktive Torrents:` auf `10000`
+    * `Maximal aktive Uploads:` auf `100` Das ist die Anzahl der Dateien, die du seedest/anbietest.
+    * `Maximal aktive Torrents:` auf `100`
 1. Klicke auf der linken Seite auf `Verbindung` und stelle dort ein:
     * Die nachfolgenden Werte sind Empfehlungen. Wenn du weißt was du tust, kannst du sie auch anders einstellen.
     * `Maximale globale Anzahl der Verbindungen` auf `500`
