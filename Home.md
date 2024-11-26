@@ -2,7 +2,8 @@
 
 ## Download
 
-Die Neuste Version der App findest du hier: https://github.com/Kla-TV/downloader/releases
+Die Neuste Version der App kannst du hier herunterladen:  
+👉 **https://github.com/Kla-TV/downloader/releases/latest**
 
 ## Kurz erklärt
 
