@@ -31,7 +31,7 @@ Mit folgenden Schritten kann der Torrent-Cient konfiguriert werden, sodass sich 
 1. Starte den Torrent-Client
 1. Öffne die Einstellungen (z.B. auf das `Zahnrad` klicken, oder im Menü `Werkzeug → Optionen`)
 1. Klicke auf der linken Seite auf `Webinterface` und stelle dort ein:
-    * IP-Adresse: `*`
+    * IP-Adresse: `127.0.0.1`
     * Port: `4242`
     * `Authentifizierung für Clients auf dem Localhost umgehen` aktivieren (Häckchen rein setzen)
 1. Klicke auf der linken Seite auf `BitTorrent` und stelle dort ein:
