@@ -16,9 +16,13 @@ Da ist alles dabei und man braucht sich um nichts manuell zu kümmern.
 
 ## Installation
 
-Der Torrent-Client kann hier heruntergeladen werden: https://www.qbittorrent.org/download
+Der Torrent-Client kann hier heruntergeladen werden:
+* Windows: https://www.fosshub.com/qBittorrent-old.html?dwl=qbittorrent_4.6.7_x64_setup.exe
+* Mac: https://www.fosshub.com/qBittorrent-old.html?dwl=qbittorrent-4.6.7.dmg
+* Linux: https://www.fosshub.com/qBittorrent-old.html?dwl=qbittorrent-4.6.7_x86_64.AppImage
 
-Es wird empfohlen, die neuste für dein System unterstützte Version zu verwenden.
+> [!WARNING]  
+> Es wird empfohlen, höchstens die Version 4.6.7 zu installieren. Die neuste Version (5.x) ist instabil.
 
 ## Konfiguration
 
