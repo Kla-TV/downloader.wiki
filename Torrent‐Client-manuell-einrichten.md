@@ -16,13 +16,13 @@ Da ist alles dabei und man braucht sich um nichts manuell zu kümmern.
 
 ## Installation
 
-Der Torrent-Client kann hier heruntergeladen werden:
+Der qBittorrent (Torrent-Client) kann hier heruntergeladen werden:
 * Windows: https://www.fosshub.com/qBittorrent-old.html?dwl=qbittorrent_4.6.7_x64_setup.exe
 * Mac: https://www.fosshub.com/qBittorrent-old.html?dwl=qbittorrent-4.6.7.dmg
 * Linux: https://www.fosshub.com/qBittorrent-old.html?dwl=qbittorrent-4.6.7_x86_64.AppImage
 
 > [!WARNING]  
-> Es wird empfohlen, höchstens die Version 4.6.7 zu installieren. Die neuste Version (5.x) ist instabil.
+> Es wird die Version `4.6.7` des Programms qBittorrent empfohlen. Die Version 5.x.x ist instabil und funktioniert nicht richtig mit dem _Kla.TV Downloader_.
 
 ## Konfiguration
 
