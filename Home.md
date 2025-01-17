@@ -5,9 +5,9 @@
 Die Neuste Version der App kannst du hier herunterladen:  
 👉 **https://github.com/kla-tv/downloader/releases/latest**
 
-## Schritt für Schritt Erklärungen (Videoanleitungen & mehr)
+## Schritt für Schritt Anleitungen (Videotutorials & mehr)
 
-👉 **https://wiki.kla.tv/books/klatv-sichern/chapter/klatv-downloader-programm-p2p**
+👉 https://wiki.kla.tv/books/klatv-sichern/chapter/klatv-downloader-programm-p2p
 
 ## Kurz erklärt
 
