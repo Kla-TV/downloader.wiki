@@ -5,6 +5,10 @@
 Die Neuste Version der App kannst du hier herunterladen:  
 👉 **https://github.com/kla-tv/downloader/releases/latest**
 
+## Schritt für Schritt Erklärungen (Videoanleitungen & mehr)
+
+👉 **https://wiki.kla.tv/books/klatv-sichern/chapter/klatv-downloader-programm-p2p**
+
 ## Kurz erklärt
 
 Der Kla.TV Downloader ermöglicht es dir Beiträge von Kla.TV nach diversen Suchkriterien auszuwählen und automatisiert herunterzuladen.
